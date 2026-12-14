@@ -1,0 +1,159 @@
+Employee ID,Full Name,Age,Email,Phone Number,Date of Birth,Joining Date,Department,Salary,Employment Status
+EMP0001,Rohan Chopra,37,rohan.chopra1@dataforge-demo.com,0000,1988-03-01,2014-07-08,Operations,75200,Active
+EMP0002,Tanvi Menon,,tanvi.menon2@dataforge-demo.com,+91 73843 55031,1992-06-04,2022-01-25,Finance,84200,Active
+EMP0003,Vikram Banerjee,32,,83513-30451,1993-03-29,2021-07-27,Marketing,67000,ACTIVE
+EMP0004,Isha Rao,61,isha.rao4@dataforge-demo.com,+91 88949 73046,1964-07-20,1996-03-24,ENGINEERING,-138900,Active
+EMP0005,Priya Shetty,46,priya.shetty5@dataforge-demo.com,+91 80916 52004,1979-10-26,2011-05-17,Marketing,52700,Active
+EMP0006,PRIYA KHAN,,priya.khan6@dataforge-demo.com,98765abc,1968-03-02,1997-09-22,operations,89500,Active
+EMP0007,Anjali Gupta,60,anjali.gupta7@dataforge-demo.com,+91 90593 52812,1965-01-19,1991-09-14,Engineering,80100,Active
+EMP0008,Neha   Joshi,37,,+91 94979 18750,1988-10-10,18 Feb 2021,HR,70700,Active
+EMP0009,Nikhil Malhotra,46,nikhil.malhotra9@dataforge-demo.com,+91 77186 71423,"May 26, 1979",2010-02-02,Sales,61400,Active
+EMP0010,Ananya Malhotra,56,ananya.malhotra10@dataforge-demo.com,+91 93606 52440,1969-12-28,1999-12-30,marketing,79600,Active
+EMP0011,Arjun Chopra,41,arjun.chopra11@dataforge-demo.com,+91 77364 20307,1984-03-18,2010-08-16,Finance,62000,Active
+EMP0012,Manish Bose,45,manish.bose12@dataforge-demo.com,+91 92949 60883,1980-10-31,2012-04-17,HR,67400,Active
+EMP0013,Rohan Joshi,32,rohan.joshi13@dataforge-demo.com,+91 99481 29312,1993-10-10,2005-10-10,human resources,57600,Active
+EMP0014,Sneha Shetty,29,sneha.shetty14@dataforge-demo.com,71749-92587,1996-02-11,1994-02-11,Marketing,57700,ACTIVE
+EMP0015,Karan Bose,58,karan.bose15@dataforge-demo.com,+91 82275 46574,18/01/1967,1994-06-18,marketing,79600,Active
+EMP0016,Riya Reddy,57,riya.reddy16@dataforge-demo.com,+91 72701 72708,31/02/1990,1993-09-09,HR,71800,Active
+EMP0017,Divya Nair,28,divya.nair17@dataforge-demo.com,+91 84868 50153,1998-01-01,2025-10-09,hr,70500,Active
+EMP 0018,Sneha Singh,51,sneha.singh18@dataforge-demo.com,+91 80854 40832,1974-01-20,28 Jul 2003,Finance,58300,active
+EMP0019,Rahul Shetty,49,rahul.shetty19@dataforge-demo.com  ,+91 92926 97224,1976-08-22,2008-01-17,Mktg,56800,Active
+EMP0020,Nikhil Patel,35,nikhil.patel20@dataforge-demo.com,+91 78166 50231,1990-08-28,09/01/2021,Marketing,47100,ON LEAVE
+emp0021,ananya das,35,ananya.das21@dataforge-demo.com,+91 86406 25909,1990-02-21,2013-09-25,Engineering,122200,Active
+EMP0022,Suresh Sharma  ,33,suresh.sharma22@dataforge-demo.com,+91 82962 22620,1992-04-27,2018-11-28,Finance,96900,Active
+EMP0023,Rohan Kapoor,38,rohan.kapoor23@dataforge-demo.com,+91 75383 54458,1987-02-18,2009-10-03,,46500,Active
+EMP0024,Kavya Bose,58,,+91 87628 36999,1967-10-12,1996-11-12,Engineering,84000,Terminated
+EMP0025,Tanvi Joshi,46,tanvi.joshi25@dataforge-demo.com,7454496269,1979-11-14,16/05/2005,Finance,53600,Active
+EMP0026,Meera Das,32,bob@@mail.com,+91 84599 49704,1993-04-15,2014-05-09,Engineering Dept,113900,Terminated
+EMP0027,Ananya Joshi,42,ananya.joshi27@dataforge-demo.com,+91 86349 56859,1983-09-04,2010-05-04,Engineering Dept,99000,On Leave
+EMP0028,Karan Patel,63,,+91 96883 37195,1962-11-12,07/16/1988,H.R.,42900,Active
+EMP0029,Kavya Iyer,37,kavya.iyer29@dataforge-demo.com,+91 91908 75428,1988-08-15,2017-09-19,Engineering,129700,Terminated
+EMP0029,Kavya Iyer,37,kavya.iyer29@dataforge-demo.com,+91 91908 75428,1988-08-15,2017-09-19,Engineering,129700,Terminated
+EMP0030,Nikhil Reddy,59,no-at-sign.com,+91 76906 22713,1966-04-23,01/22/1995,Ops,"₹40,400",Active
+EMP0031,Isha Gupta,51,isha.gupta31@dataforge-demo.com,,1974-05-23,2004-10-08,Marketing,59700,Active
+EMP0032,Arjun Kapoor,43,arjun.kapoor32@dataforge-demo.com,98080-57983,not available,2013-10-18,Operations,47100,Active
+EMP0033,Kavya Mehta,25,kavya.mehta33@dataforge-demo.com,+91 95368 90170,2000-09-30,2025-11-30,operations,77900,Active
+EMP0034,Anjali Iyer,43,anjali.iyer34@dataforge-demo.com,+91 93159 46919,1982-09-28,2008-12-31,HR,68800,Active
+emp0035,Anjali Verma,34,,+91 98430 31687,1991-06-12,2020-10-03,Engineering,155600,Active
+EMP0036,Rohan Verma,30,rohan.verma36@dataforge-demo.com,+91 75377 74792,1995-03-23,2025-11-30,Marketing,75900,on leave
+EMP0037,Priya Nair,52,priya.nair37@dataforge-demo.com,+91 84978 55066,1973-03-19,1998-01-12,Marketing,97200,Active
+EMP0038,Ananya Banerjee,63,ananya.banerjee38@dataforge-demo.com,+91 73954 97236,1962-07-23,"September 29, 1985",Eng,131400.50,Active
+EMP0039,Kavya Khan,26,dave@domain,+91 95928 82370,1999-01-28,30 Nov 2025,finance,66300,Active
+EMP0040,Divya Verma,34,divya.verma40@dataforge-demo.com,+917371217278,1991-07-17,2021-08-25,Sales,100100,Active
+EMP0041,TANVI REDDY,58,tanvi.reddy41@dataforge-demo.com,+91 85630 35779,1967-04-15,1993-09-14,Finance,120300,Terminated
+EMP0042,VARUN DAS,63,varun.das42@dataforge-demo.com,+91 89018 75098,1962-12-29,1991-06-13,HR,41200,Active
+EMP0043,Divya Mehta,63,divya.mehta43@dataforge-demo.com,+91 92149 82391,1962-04-06,1994-05-25,Finance,,Active
+EMP0043,Divya Mehta,63,divya.mehta43@dataforge-demo.com,+91 92149 82391,1962-04-06,1994-05-25,Finance,,Active
+EMP0044,Meera Kapoor,32,meera.kapoor44@dataforge-demo.com,+91 73274 32545,1993-05-15,1992-05-15,Finance  ,111300,Inactive
+EMP0045,Meera Singh,50,meera.singh45@dataforge-demo.com,+91 92599 64279,1975-05-12,00/00/0000,finance,114000,Active
+EMP0046,Sneha Iyer,49,sneha.iyer46@dataforge-demo.com,12345,1976-12-16,22/04/2009,HR,78900.50,ACTIVE
+EMP0047,Aditya Singh,53,aditya.singh47@dataforge-demo.com,+91 98773 19474,1972-09-27,1996-07-21,Marketing,88300,on leave
+EMP0048,Priya Das,40,priya.das48@dataforge-demo.com,9473993101,1985-10-05,2010-11-17,Engineering Dept,97000,Active
+EMP0049,anjali banerjee,40,anjali.banerjee49@dataforge-demo.com,+918366920393,1985-12-04,19/01/2008,Engineering,82400, Active 
+EMP0050,Aarav Menon,61,aarav.menon50@dataforge-demo.com,+91 71601 56439,1964-03-19,tomorrow,Marketing,75400,Active
+EMP0051,Riya Gupta  ,30,riya.gupta51@dataforge-demo.com,9377886600,1995-02-08,2019-11-30,Finance,114600,Active
+EMP0052,  Priya Das,56,priya.das52@dataforge-demo.com,phone,1969-04-03,13/06/2000,Engineering,121400,Active
+EMP0053,Arjun Sharma,63,arjun.sharma53@dataforge-demo.com,+91 72799 85010,14 Apr 1962,1988-01-16,finance,59300,Active
+EMP0054,Priya Mehta,27,priya.mehta54@dataforge-demo.com,+91 95306 31588,20-12-1998,30/11/2025,Operations,86100,Terminated
+EMP0055,Kavya Malhotra,40,kavya.malhotra55@dataforge-demo.com,+91 92170 22109,1985-02-27,2015-09-03,Finance,107700,On Leave
+EMP0056,aditya reddy,43,aditya.reddy56@dataforge-demo.com,+91 83883 71754,07/22/1982,2015-04-05,Ops,58700,Active
+EMP0057,Neha Patel,-61,neha.patel57@dataforge-demo.com,+918812430931,1964-06-11,19/10/1986,SALES,69200,Active
+EMP0057,Neha Patel,-61,neha.patel57@dataforge-demo.com,+918812430931,1964-06-11,19/10/1986,SALES,69200,Active
+EMP0058,Rahul Khan,49,rahul.khan58@dataforge-demo.com  ,+91 81383 31189,24 Aug 1976,2005-11-30,Sales,85500,Active
+EMP0059,Riya Banerjee,37,riya.banerjee59@dataforge-demo.com,+91 83814 58188,1988-10-25,2020-07-07,sales,unknown,Terminated
+EMP0060,Suresh Das,37,suresh.das60@dataforge-demo.com,+91 85981 16521,,2011-09-30,Finance,97300,Active
+EMP0061,Vikram Menon,62,vikram.menon61@dataforge-demo.com,+91 97567 21889,1963-05-29,1986-11-24,marketing,90800,Terminated
+EMP0062,,60,siddharth.kapoor62@dataforge-demo.com,+91 72534 75106,1965-10-20,1994-05-25,Finance,118900,Active
+EMP0063,Tanvi Shetty,57,tanvi.shetty63@dataforge-demo.com,,1968-10-09,1999-02-08,Finance,108000,Terminated
+EMP0064,VARUN VERMA,53,varun.verma64@dataforge-demo.com,+91 72851 25094,17/02/1972,2001-08-13,Human Resources,66500,Active
+EMP0065,,63,ananya.joshi65@dataforge-demo.com,+91 91831 78752,1962-04-25,1989-09-14,Sales,75600,Terminated
+EMP0066,Riya Khan,44,riya.khan66@dataforge-demo.com,97936-80735,"September 03, 1981",2005-03-01,HR,41900,Active
+EMP0066,Riya Khan,44,riya.khan66@dataforge-demo.com,97936-80735,"September 03, 1981",2005-03-01,HR,41900,Active
+EMP0067, Divya Verma ,44,divya.verma67@dataforge-demo.com,+91 76247 70410,1981-07-07,1994-07-07,Sales,90800,Inactive
+EMP0068,RAHUL MENON,28, rahul.menon68@dataforge-demo.com ,78115-57897,1997-11-29,2025-11-30,Finance,78000,Active
+EMP0069,Kavya Nair,25,kavya.nair69@dataforge-demo.com,+91 92124 44498,2000-06-04,2022-06-29,Operations,61500,Active
+EMP0070,Divya Nair,41,divya.nair70@dataforge-demo.com,+91 93408 22593,1984-02-08,14 Nov 2016,Sales,73000,Active
+EMP0071,Pooja Shetty,63,pooja.shetty71@dataforge-demo.com,+91 78128 86547,"March 13, 1962",21 Nov 1991,,44700,On Leave
+EMP0072,Pooja Iyer,59,pooja.iyer72@dataforge-demo.com,+91 90582 18610,1966-11-16,1993-05-11,HR,36600,Active
+EMP0073,Divya Malhotra,46,divya.malhotra73@dataforge-demo.com,+91 70362 37173,1979-03-30,14-01-2004,Sales,70800,Active
+EMP0074,varun menon,32,varun.menon74@dataforge-demo.com,9991071603,1993-03-25,2020-04-27,Sales,97200,Active
+EMP0075,Nikhil Malhotra,62,nikhil.malhotra75@dataforge-demo.com,+91 74095 68510,1963-09-23,1986-04-10,Operations,73500,Active
+EMP0076,Rohan Bose,,rohan.bose76@dataforge-demo.com,+91 77224 86890,09/11/1997,2025-11-30,Engineering,N/A?,Inactive
+EMP0077,Riya Nair,63,riya.nair77@dataforge-demo.com,+91 70164 10488,1962-08-01,1993-10-26,Finance,54600,Active
+EMP0078,Priya Malhotra,39,priya.malhotra78@dataforge-demo.com,+91 77156 32039,1986-03-22,2018-11-17,Operations,83200,Active
+EMP0079,manish malhotra,abc,manish.malhotra79@dataforge-demo.com,+91 94593 85417,2000-09-13,2025-11-30,Marketing,-81500,Active
+EMP0080,AARAV DAS,55,aarav.das80@dataforge-demo.com,+91 85135 59343,25 Jan 1970,1992-03-02,Marketing,84200,Active
+EMP0081,Rohan Rao,46,rohan.rao81@dataforge-demo.com,,1979-12-10,2002-08-10,Marketing,"₹52,600",Active
+EMP0082,DIVYA KHAN,24,divya.khan82@dataforge-demo.com,+917163410394,07 Mar 2001,2025-11-30,Finance,"₹96,100",Active
+EMP0083, Neha Rao ,45,neha.rao83@dataforge-demo.com,+91 93106 26517,1980-05-06,2009-09-06,ENGINEERING,76600,Active
+EMP0084,Tanvi Joshi,45,tanvi.joshi84@dataforge-demo.com,,1980-04-30,2007-12-21,Engineering,121500,Active
+EMP0085,Neha Banerjee,42,neha.banerjee85@dataforge-demo.com,7772468430,21 Aug 1983,1997-08-21,Finance,102000,Active
+EMP0086,Varun Nair,58,varun.nair86@dataforge-demo.com,+91 82120 21640,1967-12-08,1994-05-09,Marketing,68700,Active
+EMP0087,tanvi iyer,26,tanvi.iyer87@dataforge-demo.com,+91 93566 64988,1999-11-21,2023-12-19,Engineering,,Active
+EMP0088,Pooja Shetty,47,pooja.shetty88@dataforge-demo.com,+91 76528 64140,1978-06-18,2000-10-18,Operations,69500,Active
+EMP0089,Varun Sharma,52,,+91 72857 61520,12/09/1973,30-04-2000,Sales,57600,Active
+EMP0090,Isha Joshi,35,isha.joshi90@dataforge-demo.com,+91 89572 32165,01/23/1990,2017-08-05,Finance,74600,Inactive
+EMP 0091,Rahul Khan,56,rahul.khan91@dataforge-demo.com,98852-56146,1969-11-15,1996-04-21,finance,77800,Inactive
+EMP0092,Divya Joshi,28,divya.joshi92@dataforge-demo.com,,1997-06-07,2020-03-09,Ops,65900,Inactive
+EMP0093,Neha Reddy,43,neha.reddy93@dataforge-demo.com,+91 71678 16485,1982-10-04,2014-01-27,Sales,51000,On Leave
+EMP0094,Suresh Malhotra,61,suresh.malhotra94@dataforge-demo.com,+91 80023 75769,1964-03-22,1985-06-14,Finance,64400.50,Active
+EMP0095,Priya Menon,-27,priya.menon95@dataforge-demo.com,+91 82455 43503,1998-02-01,2019-06-12,Marketing,90600,Active
+EMP0096,Ananya Singh,999,ananya.singh96@dataforge-demo.com,+918094716894,1986-01-07,2015-02-11,Finance,120500,terminated
+EMP0097,Karan Chopra,-47,karan.chopra97@dataforge-demo.com,+91 92591 44905,1978-12-20,2003-08-08,Marketing,81900,terminated
+EMP0098,Pooja Reddy,63,pooja.reddy98@dataforge-demo.com,+91 85752 74034,1962-06-06,1991-08-07,Mktg,51000,Active
+EMP0099,Karan Malhotra,27,karan.malhotra99@dataforge-demo.com,+91 94048 99127,1998-10-16,2025-11-30,Finance,112000,active
+EMP0100,Ananya   Khan,46,jane#example.com,+91 72401 13710,1979-12-02,2011-03-29,Eng,138600,Active
+EMP0101,Meera Das,27,meera.das101@dataforge-demo.com,+91 98220 14018,,"December 25, 2020",Engineering,152800,Active
+EMP0102,Neha Nair,52,neha.nair102@dataforge-demo.com,87592-11251,1973-09-04,1997-01-29,Ops,64400,Active
+EMP0103,arjun singh,30,arjun.singh103@dataforge-demo.com,+91 82203 70317,08/08/1995,30/11/2025,finance,98400,Inactive
+EMP0104,Nikhil Kapoor  ,61,nikhil.kapoor104@dataforge-demo.com,+91 86185 93824,1964-04-28,1993-08-15,marketing,61000,On Leave
+EMP0105,Kavya Das,42,kavya.das105@dataforge-demo.com,8292591858,1983-03-29,2013-10-21,Operations,65100,Active
+EMP0106,siddharth iyer,30,siddharth.iyer106@dataforge-demo.com,+91 84964 56529,1995-12-28,2021-04-09,  Finance,90000,Active
+EMP0107,Aarav Gupta,24,aarav.gupta107@dataforge-demo.com,70256-40496,2001-11-25,2025-11-30,finance,64700,Active
+EMP0108,Vikram Patel,63,vikram.patel108@dataforge-demo.com,83445-22816,1962-12-29,1991-10-03,Marketing,59200,active
+EMP0109,ISHA SHARMA,47,isha.sharma109@dataforge-demo.com,+91 91403 98361,1978-08-11,2002-10-01,Marketing,"₹77,900",Inactive
+EMP0110,SIDDHARTH RAO,150,siddharth.rao110@dataforge-demo.com,+91 97098 35625,1981-02-01,2013-09-17,Finance,103500.50,Terminated
+EMP0111,Siddharth Chopra,45,siddharth.chopra111@dataforge-demo.com,+91 94275 49607,1980-06-01,2011-06-23,HR,,Active
+EMP0112,Isha Shetty,37,isha.shetty112@dataforge-demo.com,+91 99536 83931,1988-02-23,10/12/2014,HR,50300,Inactive
+EMP0113,Tanvi Menon,38,tanvi.menon113@dataforge-demo.com,+91 85244 79960,19/06/1987,2012-06-20,HR,38000,Terminated
+EMP0114,Meera Rao,24,meera.rao114@dataforge-demo.com,+91 99336 16662,2001-05-24,30-11-2025,Engineering,106500,Inactive
+EMP0115,Pooja Verma,55,pooja.verma115@dataforge-demo.com,+91 83333 84031,1970-11-15,1998-04-26,Marketing,,Active
+EMP0116,Aarav Verma,49,aarav.verma116@dataforge-demo.com,+91 73278 78641,1976-11-24,2008-12-08,Sales,,Active
+EMP0117,Pooja Chopra,63,pooja.chopra117@dataforge-demo.com,+91 81454 14406,1962-04-29,1961-04-29,Mktg,87400,ON LEAVE
+EMP0118,Neha Iyer,39,  neha.iyer118@dataforge-demo.com,+91 70134 33667,1986-11-10,2010-07-25,Sales,75100,Active
+EMP0119,Aditya Sharma,33,aditya.sharma119@dataforge-demo.com,+91 77639 31389,13/05/1992,2017-12-08,Operations,73900,Active
+EMP0120,Suresh Khan  ,50,suresh.khan120@dataforge-demo.com,7896850407,30-11-1975,2006-08-13,Operations,69600,Active
+EMP0121,Rohan Patel,42,rohan.patel121@dataforge-demo.com,+91 90249 40773,1983-12-22,2015-09-07,Engineering,75900,Active
+EMP0122,Divya Mehta,31,divya.mehta122@dataforge-demo.com,7889058074,1994-04-11,2022-02-04,Finance,81200,Active
+EMP0123,Rohan Joshi,56,rohan.joshi123@dataforge-demo.com,7180845312,1969-06-18,2002-03-01,Marketing,75600,Active
+EMP0124,Anjali Singh,44,anjali.singh124@dataforge-demo.com,+91 80960 41577,1981-11-11,2006-12-21,HR,39300,Active
+emp0125,Isha Sharma,51,isha.sharma125@dataforge-demo.com,+91 83490 47833,1974-01-24,2000-11-07,finance,76500,On Leave
+EMP0126,tanvi shetty,33,tanvi.shetty126@dataforge-demo.com  ,7853544768,1992-01-22,2019-07-03,Operations,85800,Active
+EMP0127,Isha Reddy,28,isha.reddy127@dataforge-demo.com,+91 76468 63166,1997-08-11,2025-11-30,finance,105100,Active
+EMP0128,Pooja Sharma,52,@missinglocal.org,+91 79674 41231,19/12/1973,2005-03-01,engineering,82500,On Leave
+EMP0129,AARAV PATEL,61,aarav.patel129@dataforge-demo.com,+91 89046 49454,1964-06-04,1959-06-04,marketing,86400,On Leave
+EMP0130,Meera Banerjee,-24,meera.banerjee130@dataforge-demo.com,+91 94438 34030,1990-13-45,2025-11-30,Engineering,152400,Inactive
+EMP0130,Rohit Kulkarni,-24,rohit.kulkarni129@dataforge-demo.com,+91 94438 34030,1990-13-45,2025-11-30,Engineering,152400,Inactive
+EMP0131,Meera Nair,57,meera.nair131@dataforge-demo.com,+91 79568 95980,1968-11-04,1996-02-07,HR,68300,Inactive
+EMP0132,Aditya Banerjee,46,aditya.banerjee132@dataforge-demo.com,9879236428,23/04/1979,2001-05-03,Operations,"₹43,800",Active
+EMP0133,Priya Singh,41,priya.singh133@dataforge-demo.com,9370338130,,2006-09-05,Sales,75200,Active
+EMP0134,Priya   Rao,59,priya.rao134@dataforge-demo.com,+91 71815 50434,1966-06-18,11-10-1994,Marketing,81500,Active
+EMP0135,tanvi reddy,44,tanvi.reddy135@dataforge-demo.com,+91 78699 20086,1981-08-10,1979-08-10,Sales,44100,Active
+EMP0136,Suresh Nair,63,suresh.nair136@dataforge-demo.com,+91 84684 46911,1962-01-19,1984-06-19,Engineering,99100,Active
+EMP0137,Isha Chopra,45,alice@.com,+91 87923 31823,1980-09-04,2012-02-09,Engineering Dept,98200,Terminated
+EMP0138,Meera Rao,36,john.smith@,+91 79921 53436,1989-04-24,2014-07-01,Marketing,94800,Active
+EMP0139,Meera Das,29,meera.das139@dataforge-demo.com,+91 79570 22438,1996-07-14,2025-09-09,HR,38300,Active
+EMP0139,Rohit Kulkarni,29,rohit.kulkarni138@dataforge-demo.com,+91 79570 22438,1996-07-14,2025-09-09,HR,38300,Active
+EMP0140,  VARUN VERMA,63,varun.verma140@dataforge-demo.com,+91 70938 73562,1962-05-16,1994-07-11,Marketing,47900,Active
+EMP0141,Meera Singh,,meera.singh141@dataforge-demo.com,+91 84819 10426,1965-07-21,1992-09-28,Finance,112700,Active
+EMP0142,Suresh Khan,39,suresh.khan142@dataforge-demo.com,93187-36201,1986-10-01,"November 18, 2012",Operations,83600,Active
+EMP0142,Suresh Khan,39,suresh.khan142@dataforge-demo.com,93187-36201,1986-10-01,"November 18, 2012",Operations,83600,Active
+EMP0143,,41,neha.banerjee143@dataforge-demo.com,+91 72383 42537,1984-04-06,2011-01-21,FINANCE,"₹122,400",Inactive
+EMP0144, Riya Iyer ,51,riya.iyer144@dataforge-demo.com,+91 88021 56385,23-09-1974,2002-05-20,HR,46700,Active
+EMP0145,Pooja Reddy,31,pooja.reddy145@dataforge-demo.com,+91 81499 11713,1994-11-28,2016-08-12,HR,abc,Active
+EMP0146,Ananya Bose,35,ananya.bose146@dataforge-demo.com,9215621175,27-12-1990,07/27/2022,Engineering,97700,On Leave
+EMP0147,ANANYA JOSHI,54,ananya.joshi147@dataforge-demo.com,+91 71806 25564,1971-06-12,1994-01-30,HR,70300,Inactive
+EMP0147,ANANYA JOSHI,54,ananya.joshi147@dataforge-demo.com,+91 71806 25564,1971-06-12,1994-01-30,HR,70300,Inactive
+EMP0148,Aditya Iyer,24,eve smith@mail.com,+91 70497 62002,23/08/2001,2025-08-24, operations ,90800,Active
+EMP0149,Sneha Iyer,thirty,sneha.iyer149@dataforge-demo.com,+91 74961 65960,1984-11-22,1981-11-22,Operations,66700,Active
+EMP0150,Arjun Menon,61,arjun.menon150@dataforge-demo.com,+91 78842 97902,1964-01-08,1990-07-05,HR,-68800,On Leave

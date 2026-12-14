@@ -1,0 +1,102 @@
+/* DataForge - interface styling.
+   Dark navy sidebar, light workspace, teal accent. System fonts only (no external requests). */
+
+:root {
+  --df-navy: #0f1b33;
+  --df-navy-2: #17294d;
+  --df-navy-line: #26395f;
+  --df-bg: #f5f7fa;
+  --df-card: #ffffff;
+  --df-line: #e2e8f0;
+  --df-text: #0f172a;
+  --df-muted: #64748b;
+  --df-teal: #0f766e;
+  --df-teal-soft: #ccfbf1;
+}
+
+html, body, .stApp, [data-testid="stAppViewContainer"] {
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--df-text);
+}
+.stApp { background: var(--df-bg); }
+.block-container { padding-top: 2rem; padding-bottom: 4rem; max-width: 1280px; }
+header[data-testid="stHeader"] { background: transparent; }
+
+/* ---------- Sidebar ---------- */
+[data-testid="stSidebar"] {
+  background: var(--df-navy);
+  border-right: 1px solid var(--df-navy-line);
+}
+[data-testid="stSidebar"] * { color: #cbd5e1; }
+[data-testid="stSidebar"] hr { border-color: var(--df-navy-line); }
+[data-testid="stSidebar"] [data-baseweb="select"] > div {
+  background: var(--df-navy-2);
+  border-color: var(--df-navy-line);
+}
+[data-testid="stSidebar"] [data-baseweb="select"] svg { fill: #cbd5e1; }
+
+.df-brand { font-size: 1.15rem; font-weight: 650; letter-spacing: .02em; color: #fff !important; margin: 0; }
+.df-brand-sub { font-size: .75rem; color: #94a3b8 !important; margin: .15rem 0 1rem 0; }
+.df-side-label { font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; color: #7c8db0 !important; margin: 1rem 0 .35rem 0; }
+.df-side-status { font-size: .8rem; line-height: 1.5; color: #cbd5e1 !important; }
+.df-side-status b { color: #fff !important; font-weight: 600; }
+
+/* navigation radio rendered as a vertical list */
+[data-testid="stSidebar"] [role="radiogroup"] { gap: .1rem; }
+[data-testid="stSidebar"] [role="radiogroup"] label {
+  padding: .45rem .65rem; border-radius: 6px; width: 100%; cursor: pointer;
+  border-left: 3px solid transparent;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:hover { background: var(--df-navy-2); }
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+  background: var(--df-navy-2); border-left-color: #2dd4bf;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) * { color: #fff !important; font-weight: 600; }
+[data-testid="stSidebar"] [role="radiogroup"] label > div:first-child { display: none; } /* hide radio dot */
+
+/* ---------- Page header ---------- */
+.df-header { border-bottom: 1px solid var(--df-line); padding-bottom: .9rem; margin-bottom: 1.4rem; }
+.df-header h1 { font-size: 1.55rem; font-weight: 650; margin: 0; letter-spacing: -.01em; }
+.df-header p { color: var(--df-muted); margin: .3rem 0 0 0; font-size: .95rem; }
+
+/* ---------- Cards and metrics ---------- */
+[data-testid="stMetric"] {
+  background: var(--df-card); border: 1px solid var(--df-line); border-radius: 8px;
+  padding: .85rem 1rem; box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+}
+[data-testid="stMetricLabel"] { color: var(--df-muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
+[data-testid="stMetricValue"] { font-size: 1.55rem; font-weight: 650; }
+
+.df-card {
+  background: var(--df-card); border: 1px solid var(--df-line); border-radius: 8px;
+  padding: 1rem 1.1rem; box-shadow: 0 1px 2px rgba(15, 23, 42, .04); height: 100%;
+}
+.df-card h4 { margin: 0 0 .3rem 0; font-size: .95rem; }
+.df-card p { margin: 0; color: var(--df-muted); font-size: .85rem; line-height: 1.45; }
+.df-step { color: var(--df-teal); font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+
+/* ---------- Widgets ---------- */
+.stButton > button, .stDownloadButton > button {
+  border-radius: 6px; border: 1px solid #cbd5e1; font-weight: 550; box-shadow: none;
+}
+.stButton > button[kind="primary"], .stDownloadButton > button[kind="primary"] {
+  background: var(--df-teal); border-color: var(--df-teal); color: #fff;
+}
+.stButton > button[kind="primary"]:hover { background: #0b5f59; border-color: #0b5f59; }
+
+[data-testid="stTabs"] button[role="tab"] { font-weight: 550; }
+[data-testid="stTabs"] button[aria-selected="true"] { color: var(--df-teal); }
+[data-testid="stDataFrame"] { border: 1px solid var(--df-line); border-radius: 8px; overflow: hidden; }
+[data-testid="stExpander"] { background: var(--df-card); border: 1px solid var(--df-line); border-radius: 8px; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 8px; }
+
+/* ---------- Severity badges ---------- */
+.sev { display: inline-block; padding: .1rem .5rem; border-radius: 999px; font-size: .72rem; font-weight: 650; }
+.sev-high { background: #fee2e2; color: #991b1b; }
+.sev-medium { background: #fef3c7; color: #92400e; }
+.sev-low { background: #e0f2fe; color: #075985; }
+
+@media (max-width: 900px) {
+  .block-container { padding-left: 1rem; padding-right: 1rem; }
+  .df-header h1 { font-size: 1.3rem; }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Employee dataset - demo schema",
+  "columns": {
+    "Employee ID": {
+      "type": "id",
+      "required": true,
+      "unique": true,
+      "pattern": "EMP\\d{4}",
+      "pattern_description": "Employee IDs look like EMP0001 (capital letters, no space).",
+      "severity": "High"
+    },
+    "Full Name": {"type": "name", "required": true, "severity": "High"},
+    "Age": {"type": "integer", "required": true, "min": 18, "max": 70, "severity": "High"},
+    "Email": {"type": "email", "required": true, "severity": "High"},
+    "Phone Number": {"type": "phone", "required": false},
+    "Date of Birth": {"type": "date", "required": true, "min_date": "1940-01-01", "max_date": "today", "severity": "High"},
+    "Joining Date": {"type": "date", "required": true, "min_date": "1980-01-01", "max_date": "today", "severity": "High"},
+    "Department": {
+      "type": "categorical",
+      "required": true,
+      "allowed_values": ["HR", "Engineering", "Sales", "Finance", "Marketing", "Operations"],
+      "value_map": {
+        "human resources": "HR",
+        "h.r.": "HR",
+        "eng": "Engineering",
+        "engineering dept": "Engineering",
+        "sale": "Sales",
+        "fin": "Finance",
+        "mktg": "Marketing",
+        "ops": "Operations"
+      },
+      "severity": "Medium"
+    },
+    "Salary": {"type": "numeric", "min": 0, "max": 1000000, "severity": "High"},
+    "Employment Status": {
+      "type": "categorical",
+      "allowed_values": ["Active", "Inactive", "On Leave", "Terminated"],
+      "severity": "Medium"
+    }
+  },
+  "cross_rules": [
+    {
+      "type": "compare",
+      "left": "Joining Date",
+      "operator": ">=",
+      "right": "Date of Birth",
+      "offset": 18,
+      "offset_unit": "years",
+      "severity": "High",
+      "description": "An employee must be at least 18 years old on the joining date."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#0f766e"
+backgroundColor = "#f5f7fa"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f172a"
+
+[server]
+# Uploaded data stays in the running Python process; nothing is sent anywhere.
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
